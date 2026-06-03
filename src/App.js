@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import axios from "axios";
 import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, Cell } from "recharts";
 
-const API = "http://127.0.0.1:8000";
+const API = "https://nhl-shot-predictor.onrender.com";
 const neonGreen = "#39FF14";
 const neonBlue = "#00D4FF";
 const card = "#0d1f35";
